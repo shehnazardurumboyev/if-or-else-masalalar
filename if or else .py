@@ -170,7 +170,4 @@ else:
     print('uyqu vaqti')
 '''
 
-rezyumen = int(input("tajribangi qancha: "))
-if <= 3:
-    print('boshlovchi')
 
